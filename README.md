@@ -26,6 +26,9 @@ Repositório contendo os códigos e arquivos utilizados nas aulas práticas da d
 - Prática 7
   - DSP_1_PRATICA_7.iynp (Todas as Questões da Aula Prática)
 
+- Prática 8
+  - DSP_1_PRATICA_8.iynp (Todas as Questões da Aula Prática)
+
 
 
 ## Requisitos
